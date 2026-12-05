@@ -1,0 +1,30 @@
+{
+  "name": "conventions-sync",
+  "title": "Conventions Sync",
+  "tagline": "Apply your shared templates to a repo and find drift later; works on new and existing repos.",
+  "category": "setup",
+  "version": "1.0.0",
+  "harnesses": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "t3-code"
+  ],
+  "requires": [
+    "node>=20",
+    "git"
+  ],
+  "works_with": [
+    "new-project",
+    "project-bootstrap",
+    "quality-gates",
+    "secrets-hygiene",
+    "project-doctor"
+  ],
+  "triggers": [
+    "apply my templates to this repo",
+    "sync templates",
+    "this repo drifted from my conventions",
+    "roll out the new CI template"
+  ]
+}

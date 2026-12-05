@@ -1,0 +1,22 @@
+{
+  "should_trigger": [
+    "apply my templates to this repo",
+    "this old repo drifted from my conventions, bring it back in line",
+    "sync templates into every repo under ~/code/products and show me the diffs first",
+    "I changed verify.yml in my infra templates, roll it out",
+    "roll out the new lefthook config to all my projects",
+    "copy mise.toml, lefthook.yml and guard-db.ts from my template folder into this new app",
+    "which of my repos have a CI workflow that differs from the template?",
+    "bring this legacy project up to my standard setup (task runner, hooks, CI, guard)"
+  ],
+  "should_not_trigger": [
+    "design a minimal CI workflow for free github minutes",
+    "create a new project",
+    "check this project against my profile",
+    "my preview database is shared with production",
+    "write my conventions profile",
+    "add a pre-commit hook that runs prettier",
+    "clean up stale worktrees",
+    "upgrade next.js to the latest version"
+  ]
+}
